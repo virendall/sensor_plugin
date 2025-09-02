@@ -1,0 +1,21 @@
+name: sensor_android
+description: Android implementation of the federated sensor plugin.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensor_platform_interface:
+    path: ../sensor_platform_interface
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.sensor
+        pluginClass: SensorAndroidPlugin
+

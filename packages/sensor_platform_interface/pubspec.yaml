@@ -1,0 +1,20 @@
+name: sensor_platform_interface
+description: Platform interface for sensor federated plugin (device info + gyroscope).
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  # No plugin declaration here; this is the platform interface package.
+

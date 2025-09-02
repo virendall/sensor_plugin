@@ -1,0 +1,25 @@
+name: sensor
+description: App-facing federated plugin for device info and gyroscope.
+version: 0.1.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sensor_platform_interface:
+    path: ../sensor_platform_interface
+  sensor_android:
+    path: ../sensor_android
+  sensor_ios:
+    path: ../sensor_ios
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        default_package: sensor_android
+      ios:
+        default_package: sensor_ios
